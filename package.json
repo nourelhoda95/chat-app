@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "social-app",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start:dev": "concurrently \"tsc --watch\" \"node --watch .\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^7.0.0",
+    "mongoose": "^8.18.2",
+    "mysql2": "^3.15.1",
+    "nodemailer": "^7.0.9",
+    "sequelize": "^6.37.7",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.6.0",
+    "@types/nodemailer": "^7.0.2",
+    "concurrently": "^9.2.1"
+  }
+}
